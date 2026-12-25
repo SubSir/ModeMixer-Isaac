@@ -22,7 +22,9 @@
 - [b]Enter[/b] to apply mode changes &amp; restart
 - [b]Esc[/b] or [b]/[/b] to close
 
-Pure Lua, no external dependencies. Optional Mod Config Menu Pure support included. Requires Repentance+ for Christmas and Crime modes.</description>
+Pure Lua, no external dependencies. Optional Mod Config Menu Pure support included. Requires Repentance+ for Christmas and Crime modes.
+
+[b]Source Code (GitHub)[/b]: https://github.com/SubSir/ModeMixer-Isaac</description>
     <version>2.1</version>
     <visibility>Public</visibility>
     <tag id="Lua"/>
