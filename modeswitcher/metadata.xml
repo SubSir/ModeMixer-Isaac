@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Mode Mixer - Christmas+ / Crime / G FUEL</name>
+    <directory>modeswitcher</directory>
+    <id>3862978039</id>
+    <description>Mix and stack Isaac's built-in secret game modes (Christmas, Crime, G FUEL) freely from a single in-game panel — play any mode solo, stack 2 or all 3 at once, or switch back to Normal in one click.
+
+[b]Built-in Secret Modes (stackable!)[/b]
+- [b]Christmas[/b] (H0H0 H0H0): Christmas tree &amp; presents on floors 1-8, snow, frozen floors &amp; holiday music
+- [b]Crime[/b] (V1CE BSMT): Guns, ammo, wanted stars &amp; police ambushes
+- [b]G FUEL[/b] (GFVE LLLL): G FUEL cans every floor, gun tears &amp; explosions
+- Toggle any 1, 2, or all 3 ON together — or turn all OFF for regular runs.
+
+[b]Optional Christmas+ Extras[/b]
+- [b]Auto-ship presents[/b]: Touch a present in any room to ship it straight back to the starting room's Christmas tree (no hauling across the floor).
+- [b]Treasure pool reward[/b]: Replaces the hardcoded 8 fixed Christmas tree rewards with real Treasure Room pool items (POOL_TREASURE), so every floor gives a fresh build.
+
+[b]Controls[/b]
+- Press [b]/[/b] in game to open the Mode Mixer panel
+- [b]Up / Down[/b] (or [b]W / S[/b]) to select
+- [b]Left / Right[/b] (or [b]Space[/b]) to toggle ON / OFF
+- [b]Enter[/b] to apply mode changes &amp; restart
+- [b]Esc[/b] or [b]/[/b] to close
+
+Pure Lua, no external dependencies. Optional Mod Config Menu Pure support included. Requires Repentance+ for Christmas and Crime modes.</description>
+    <version>2.1</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Tweaks"/>
+</metadata>
